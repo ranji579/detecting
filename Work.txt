@@ -1,0 +1,23 @@
+Detecting Fraudulent Student Communication in a Multiple Choice Online Test Environment  
+
+
+
+
+sid	
+student_name	
+exam_mode	
+tot_question	
+tot_que_attempted	
+que_att_within_idl_time	
+idl_time_correct_que	
+tot_correct_que	
+questions_to_pass	
+result	
+tot_exam_time	
+exam_finish_time_in_sec	
+finish_time_in_min	
+ip_address	
+date_time	
+prediction
+hcode
+        
